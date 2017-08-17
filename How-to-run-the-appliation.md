@@ -1,4 +1,4 @@
-# Run the application 
+# STEPS
 1. open the terminal
 2. cd Homestead
 3. vagrant up
