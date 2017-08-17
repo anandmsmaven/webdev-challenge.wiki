@@ -22,8 +22,7 @@ Install latest vertion from https://www.vagrantup.com/downloads.html
 10. Vagrant ssh
 11. composer create-project laravel/laravel {directory} "5.0.*"
 
-# Start the application 
-1. Use the hostname in the browser to run the application
+
 
 
 
