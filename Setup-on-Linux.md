@@ -13,7 +13,7 @@ Install latest version from [Install Vagrant](https://www.vagrantup.com/download
 1. vagrant box add laravel/homestead
 2. Clone it using `git clone https://github.com/laravel/homestead.git Homestead`
 3. create a folder named 'Code' in home directory
-4. cd Code/
+4. `cd Code/`
 5. bash init.sh(now create yaml file in .homestead)
 6. ssh-keygen -t rsa -C "you@homestead"
 7. Open the yaml file to map the hostname to the project folder
